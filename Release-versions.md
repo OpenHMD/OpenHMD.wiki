@@ -4,5 +4,5 @@ So, after a weekend of hacking in lovely Sweden, eating to much sweets and drink
 |:-------:|:-------------:|:----:|
 | 0.2.0   | 'Stroopwafel' |      |
 | 0.3.0   | 'Djungelvral' |      |
-| 0.4.0   | 'TBD'         |      |
+| 0.4.0   | 'Tutti Frutti'|      |
 | 0.5.0   | 'Mince Pie'   |      |
