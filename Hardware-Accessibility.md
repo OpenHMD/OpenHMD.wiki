@@ -4,6 +4,8 @@ Feel free to add what VR hardware you own or have access to below.
 |:----------:|:-------:|:------:|:------:|:------:|:--------:|
 | CandyAngel | Own     |  Own   |        |        | Own      |
 | TheONlyJoey| Own     |  Access| Own    |        |          |
+| Wallbraker |         | Own    | Own    | Own    | Own      |
+
 
 | Abbreviation  | Description       |
 |:-------------:|:-----------------:|
