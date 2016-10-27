@@ -7,3 +7,4 @@ So, after a weekend of hacking in lovely Sweden, eating too much sweets and drin
 | 0.4.0   | 'Refreshers'           |                  |
 | 0.5.0   | 'Mince Pie'            |                  |
 | 0.6.0   | 'Cheese Bacon Biscuit' |                  |
+| 0.7.0   | 'Wiener Schnitzel'     |                  |
