@@ -1,12 +1,12 @@
 Feel free to add what VR hardware you own or have access to below.
 
-| Name       | ER P5   | OR DK1 | OR DK2 | OR CV1 | HTC Vive |
-|:----------:|:-------:|:------:|:------:|:------:|:--------:|
-| CandyAngel | Own     | Own    |        |        | Own      |
-| TheOnlyJoey| Own     | Access | Own    |        |          |
-| Wallbraker |         | Own    | Own    | Own    | Own      |
-| Xyem       | Own     | Own    |        |        |          |
-| noname     |         | Own    | Own    | Own    | Own      |
+| Name       | ER P5   | OR DK1 | OR DK2 | OR CV1 | HTC Vive | PSVR |
+|:----------:|:-------:|:------:|:------:|:------:|:--------:|:----:|
+| CandyAngel | Own     | Own    |        |        | Own      |      |
+| TheOnlyJoey| Own     | Access | Own    |        |          | Own  |
+| Wallbraker |         | Own    | Own    | Own    | Own      |      |
+| Xyem       | Own     | Own    |        |        |          |      |
+| noname     |         | Own    | Own    | Own    | Own      |      |
 
 
 | Abbreviation  | Description       |
