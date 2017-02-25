@@ -1,0 +1,32 @@
+# Udev rules
+
+On Linux, to access a HMD you have to add the udev rules to your system, this is mostly done by running these commands as root, and then re-plugging your device.
+
+> echo 'SUBSYSTEM=="usb", ATTR{idVendor}=="2833", MODE="0666", GROUP="plugdev"' > /etc/udev/rules.d/83-hmd.rules
+> udevadm control --reload-rules
+
+In this case the idVendor is 2833, which is the vendor id of Oculus used for the HID devices.
+This can be replaced by any vendor to add permission to use those devices.
+The required id can also be found when running lsusb and looking at the vendor.
+
+# Device list
+
+If more then 1 id is listed, this means multiple vendors has worked on a device and requires all to function properly.
+
+Oculus
+> 2833
+
+Vive
+
+> 0bb4
+
+> 28de
+
+Deepoon
+> 0483
+
+Sony PSVR
+> 054c
+
+OSVR:
+> 1532
