@@ -30,3 +30,7 @@ Sony PSVR
 
 OSVR:
 > 1532
+
+Pimax 4K:
+> 2833
+> 0483
