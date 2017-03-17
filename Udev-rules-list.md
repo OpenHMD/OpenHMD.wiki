@@ -3,7 +3,7 @@
 On Linux, to access a HMD you have to add the udev rules to your system, this is mostly done by running these commands as root, and then re-plugging your device.
 
 > echo 'SUBSYSTEM=="usb", ATTR{idVendor}=="2833", MODE="0666", GROUP="plugdev"' > /etc/udev/rules.d/83-hmd.rules
-> udevadm control --reload-rules
+> && udevadm control --reload-rules
 
 In this case the idVendor is 2833, which is the vendor id of Oculus used for the HID devices.
 This can be replaced by any vendor to add permission to use those devices.
