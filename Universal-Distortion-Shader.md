@@ -1,7 +1,7 @@
-#About
+# About
 The universal distortion shader is a GLSL implementation of the [PanoTools](http://wiki.panotools.org/Panorama_tools) [lens distortion](http://wiki.panotools.org/Lens_correction_model) model.  This means that anyone with [Hugin](http://hugin.sourceforge.net/) and a wide enough camera can measure the distortion of a new HMD and use it with OpenHMD.
 
-#Usage
+# Usage
 The shaders are only the distortion correction portion of the render pipeline.  The vertex shader passes the first texture co-ordinate through unchanged and does the standard OpenGL MVP transform.  The fragment shader warps the texture co-ords according to the lens distortion model.  The expected usage is that the application will first render the Left and right eyes to separate textures with no distortion.  Then each eye will be textured on a quad covering the appropriate region of the HMD.  In order to use the shader, some uniforms need to be set.
 * tex2d warpTexture
   * The eye texture which will be distorted.
