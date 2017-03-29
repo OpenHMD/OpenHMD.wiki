@@ -4,29 +4,30 @@ The universal distortion shader is a GLSL implementation of the [PanoTools](http
 #Usage
 The shaders are only the distortion correction portion of the render pipeline.  The vertex shader passes the first texture co-ordinate through unchanged and does the standard OpenGL MVP transform.  The fragment shader warps the texture co-ords according to the lens distortion model.  The expected usage is that the application will first render the Left and right eyes to separate textures with no distortion.  Then each eye will be textured on a quad covering the appropriate region of the HMD.  In order to use the shader, some uniforms need to be set.
 * tex2d warpTexture
- - The eye texture which will be distorted.
+  * The eye texture which will be distorted.
 * vec2 ViewportScale
- - Scale from texture co-ords to real world units
- - Usually eye_w, eye_h in meters
- - Typically constant for both eyes
+  * Scale from texture co-ords to real world units
+  * Usually eye_w, eye_h in meters
+  * Typically constant for both eyes
 * vec2 LensCenter
- - Position of lens center in real world units
- - Usually near eye_w/2, eye_h/2 in meters
- - Measured from texture origin (lower left)
-* float WarpScale
- - Distortion overall scale in m
- - Usually ~eye_w/2
- - This sets the physical size of the distorted rendering
- - {e.g. max(LensCenter.x, ViewportScale.x - LensCenter.x)}
-* vec4 HmdWarpParam
- - Distortion coefficients
- - PanoTools model [a,b,c,d]
- - Usually d = 1 - (a + b + c)
-* vec3 aberr
- - Chromatic distortion post scaling
- - Each of R,G,B co-ords are multiplied by these terms to independently scale the final image channels
 
-#Measuring distortion Coefficients for a new HMD
+  * Position of lens center in real world units
+  * Usually near eye_w/2, eye_h/2 in meters
+  * Measured from texture origin (lower left)
+* float WarpScale
+  * Distortion overall scale in m
+  * Usually ~eye_w/2
+  * This sets the physical size of the distorted rendering
+  * {e.g. max(LensCenter.x, ViewportScale.x - LensCenter.x)}
+* vec4 HmdWarpParam
+  * Distortion coefficients
+  * PanoTools model [a,b,c,d]
+  * Usually d = 1 - (a + b + c)
+* vec3 aberr
+  * Chromatic distortion post scaling
+  * Each of R,G,B co-ords are multiplied by these terms to independently scale the final image channels
+
+# Measuring distortion Coefficients for a new HMD
 More detail required, but the basic steps are:
 
 1. Find a camera with a wide enough FoV (fisheyes may be required).  e.g. [Canon EOS-M](https://en.wikipedia.org/wiki/Canon_EOS_M) with a [Rokinon 7.5mm](http://www.samyang-lens.co.uk/samyang-75mm-f35-umc-fisheye-mft.html) and [Conversion kit](http://shop.nodalninja.com/products/conversion-tool-kit-for-samyang-7-5mm-lens-with-sony-e-mount-f6228)
