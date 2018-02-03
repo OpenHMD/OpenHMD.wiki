@@ -2,7 +2,9 @@ There is **no** registered OpenHMD event at FOSDEM 2018.
 
 Please edit this wiki page for organizing an informal meet up.
 
-Where and when we meet: TODO
+Where and when we meet:
+BoF room H.3228 Saturday 18:00-19:00 (maybe longer?)
+
 
 Attending and bringing hardware:
 * Christoph Haag (Vive)
