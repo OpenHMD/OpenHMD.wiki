@@ -7,3 +7,4 @@
 | Playstation VR (PSVR)   | Yes (master)                | Yes                | No       | No                    |
 | Deepoon E2              | Yes (0.2.0)                 | Yes                | No       | No                    |
 | NOLO                    | Yes (master)                | Yes                | Yes      | -                     |
+| Samsung GearVR(Gen1)    | Yes (master)                | Yes                | No       | -                     |
