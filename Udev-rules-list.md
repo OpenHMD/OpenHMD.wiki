@@ -43,3 +43,6 @@ Pimax 4K:
 
 NOLO CV1:
 > 0483
+
+Samsung GearVR:
+> 04E8
