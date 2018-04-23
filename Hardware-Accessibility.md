@@ -8,7 +8,7 @@ Feel free to add what VR hardware you own or have access to below.
 | Xyem       | Own     | Own    |        |        |          |      |                  |      |
 | noname     |         | Own    | Own    | Own    | Own      |      |                  |      |
 | thfr       |         |        |        |        |          |      | Own              | Own  |
-
+| alex9099   |         |        |        | Own    |          |      |                  |      |
 
 | Abbreviation  | Description           |
 |:-------------:|:---------------------:|
