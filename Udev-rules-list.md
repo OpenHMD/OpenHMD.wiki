@@ -46,3 +46,6 @@ NOLO CV1:
 
 Samsung GearVR:
 > 04E8
+
+HP Mixed Reality:
+> 03F0
