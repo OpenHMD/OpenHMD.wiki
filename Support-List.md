@@ -3,9 +3,10 @@
 | Oculus Rift DK1         | Yes (0.1.0)                 | Yes                | No       | Yes                   |
 | Oculus Rift DK2         | Yes (0.2.0)                 | Yes                | No       | Yes                   |
 | Oculus Rift CV1         | Yes (master)                | Yes                | No       | Yes                   |
-| HTC Vive                | Yes (master)                | Yes (experimental) | No       | [preliminary](https://github.com/OpenHMD/OpenHMD/pull/90) |
+| HTC Vive                | Yes (master)                | Yes                | No       | [preliminary](https://github.com/OpenHMD/OpenHMD/pull/90) |
 | Playstation VR (PSVR)   | Yes (master)                | Yes                | No       | No                    |
 | Deepoon E2              | Yes (0.2.0)                 | Yes                | No       | Warpless Lenses       |
 | NOLO                    | Yes (master)                | Yes                | Yes      | -                     |
 | Samsung GearVR(Gen1)    | Yes (master)                | Yes                | No       | -                     | Hooked up to a PC with microusb-usb a adapter |
 | Microsoft Mixed Reality | Yes (Master)                | Yes                | No       | No                    | Tested with Acer AH100 and Samsung Odyssey    |
+| 3Glasses D3             | Yes (Master)                | Yes                | No       | Yes                   |
