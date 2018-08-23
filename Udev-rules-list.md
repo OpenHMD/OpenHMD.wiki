@@ -49,3 +49,6 @@ Samsung GearVR:
 
 HP Mixed Reality:
 > 03F0
+
+Lenovo Mixed Reality:
+> 045e
