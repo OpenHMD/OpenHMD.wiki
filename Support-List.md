@@ -8,5 +8,5 @@
 | Deepoon E2              | Yes (0.2.0)                 | Yes                | No       | Warpless Lenses       |
 | NOLO                    | Yes (master)                | Yes                | Yes      | -                     |
 | Samsung GearVR(Gen1)    | Yes (master)                | Yes                | No       | -                     | Hooked up to a PC with microusb-usb a adapter |
-| Microsoft Mixed Reality | Yes (Master)                | Yes                | No       | No                    | Tested with Acer AH100 and Samsung Odyssey    |
+| Microsoft Mixed Reality | Yes (Master)                | Yes                | No       | No                    | Tested with Acer AH100, Samsung Odyssey, and Dell Visor    |
 | 3Glasses D3             | Yes (Master)                | Yes                | No       | Yes                   |
