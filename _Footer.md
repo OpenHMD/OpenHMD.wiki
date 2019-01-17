@@ -1,1 +1,1 @@
-[Versions](Release-Versions) - [Devices](Support-Sist) - [Availability](Hardware-Accessibility)
+[[Versions|Release-Versions]] - [[Devices|Support-List]] - [[Availability|Hardware-Accessibility]]
