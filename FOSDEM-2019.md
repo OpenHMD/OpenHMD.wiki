@@ -15,5 +15,5 @@
 
 ## Stands
 * K (Level 1): Mozilla
-* K (Level 2): VideLAN
+* K (Level 2): VideoLAN
 * K (Level 2): Godot Engine
