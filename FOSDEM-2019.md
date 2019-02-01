@@ -1,9 +1,10 @@
 # Meetups
-1. BoF room - TBD
+1. BoF room - Sunday 16:00-17:00 https://fosdem.org/2019/schedule/event/bof_openhmd/
 2. Monday after FOSDEM - TBD
 
 ## Attending, bringing hardware
 * 1 & 2: Christoph Haag (Vive)
+* 1 & 2: Joey Ferwerda (PSVR, LG R100)
 
 # Interesting stuff
 ## Talks
