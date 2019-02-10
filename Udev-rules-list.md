@@ -18,40 +18,19 @@ The required id can also be found when running lsusb and looking at the vendor.
 
 If more then 1 id is listed, this means multiple vendors has worked on a device and requires all to function properly.
 
-Oculus
-> 2833
+| Device  | idVendor |
+| ------- | -------- |
+| Oculus  | 2833 |
+| Vive  | 0bb4 |
+||28de |
+| Deepoon |0483|
+| Sony PSVR |054c|
+| OSVR |1532|
+| Pimax 4K |2833|
+| |0483|
+| NOLO CV1 |0483|
+| Samsung GearVR |04E8| 
+| HP Mixed Reality |03F0| 
+| Lenovo Mixed Reality |045e| 
+| DreamWorld DreamGlass AR |0483| 
 
-Vive
-
-> 0bb4
-
-> 28de
-
-Deepoon
-> 0483
-
-Sony PSVR
-> 054c
-
-OSVR:
-> 1532
-
-Pimax 4K:
-> 2833
-
-> 0483
-
-NOLO CV1:
-> 0483
-
-Samsung GearVR:
-> 04E8
-
-HP Mixed Reality:
-> 03F0
-
-Lenovo Mixed Reality:
-> 045e
-
-DreamWorld DreamGlass AR
-> 0483
