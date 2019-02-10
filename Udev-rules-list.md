@@ -52,3 +52,6 @@ HP Mixed Reality:
 
 Lenovo Mixed Reality:
 > 045e
+
+DreamWorld DreamGlass AR
+> 0483
