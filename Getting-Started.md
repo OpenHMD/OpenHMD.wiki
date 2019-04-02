@@ -24,7 +24,7 @@ OpenHMD provides functionality required for applications to implement VR support
 ## What OpenHMD does not provide
 
 * A compositor or other framework for rendering to a HMD. An application using OpenHMD is responsible for creating a window the size of the HMD display and applying the lens distortion shader itself. Example code how to do this can be found in `examples/opengl`. This means unless an application implements direct mode on its own (basicall no application does this), OpenHMD applications will not support direct mode and [extended mode must be used](https://github.com/OpenHMD/OpenHMD/wiki/Extended-Mode).
-* A fully featured replacement driver for any HMD hardware. The current support status can be found [on the OpenHMD website](http://www.openhmd.net/index.php/devices/).
+* All drivers at the same support level as official drivers. The current support status can be found [on the OpenHMD website](http://www.openhmd.net/index.php/devices/).
 * A drop in replacement for other VR runtimes or SDKs. To use an application with OpenHMD, it has to be developed for using OpenHMD's API.
   * Examples of applications that use OpenHMD: Blender, Godot games that include the godot-openhmd addon, VLC 4.0 (not yet released).
   * If other Runtimes/SDKs provide an interface for device plugins, a device plugin using OpenHMD as backend can be developed. For an example See SteamVR-OpenHMD below.
