@@ -32,5 +32,7 @@ If more then 1 id is listed, this means multiple vendors has worked on a device 
 | Samsung GearVR |04E8| 
 | HP Mixed Reality |03F0| 
 | Lenovo Mixed Reality |045e| 
-| DreamWorld DreamGlass AR |0483| 
+| DreamWorld DreamGlass AR |0483|
+| Dell Visor | 04b4 |
+||045e| 
 
