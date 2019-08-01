@@ -28,4 +28,4 @@
 | WMR Controllers         | Yes (branch)                | Yes                | No       | hidapi-hidraw only for now (linux only)|
 | Playstation Move        | Yes (branch)                | Yes                | No       | hidapi-hidraw only for now (linux only)|
 | Playstation DualShock 4 | Yes (branch)                | Yes                | No       | hidapi-hidraw only for now (linux only)|
-| Oculus Touch            | Yes (branch)                | Yes                | No       |                       |
+| Oculus Touch + Remote   | Yes (master)                | Yes                | No       | Requires to be pre-paired to a HMD before|
