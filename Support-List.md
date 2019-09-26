@@ -15,7 +15,7 @@
 | LG R100 (LG 360 VR)     | Yes (branch)                | Yes                | -        | No                    |
 | WVR1 (SpearI FHD)       | Yes (master)                | Yes                | -        | No                    | |
 | WVR2 (SpearI 2K)        | Yes (master)                | Yes                | -        | No                    | |
-| WVR3 (SpearII)          | Yes (master)                | Yes                | -        | No                    | |
+| WVR3 (SpearII)          | Yes (master)                | Yes                | -        | Yes                   | |
 
 # AR
 
