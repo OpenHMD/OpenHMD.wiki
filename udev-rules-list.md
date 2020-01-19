@@ -42,6 +42,8 @@ If more than one ID is listed, this means multiple vendors have worked on a devi
 |                          | 0483 |
 | NOLO CV1                 | 0483 |
 | Samsung GearVR           | 04E8 |
+| Samsung Odyssey+         | 04e8 |
+|                          | 045e |
 | HP Mixed Reality         | 03F0 |
 | Lenovo Mixed Reality     | 045e |
 | DreamWorld DreamGlass AR | 0483 |
