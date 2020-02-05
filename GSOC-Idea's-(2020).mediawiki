@@ -1,0 +1,113 @@
+=== Extend Oculus positional implementation to other outside-in headsets ===
+
+Currently we have a somewhat working method for positional tracking for the Oculus DK2/CV1 which uses a single/multi IR camera to do blob tracking.
+Since multiple devices (like PSVR) use outside-in tracking methods, we can extend this implementation to be more general purpose with configurable parameters.
+
+;Required skills / knowledge: C99, Computer Vision (intermediate knowledge of the material, opencv)
+
+;Difficulty: medium
+
+=== Implement XR optimized filtering for sensor fusion ===
+
+OpenHMD currently just has a Complementary filter for IMU fusion and using some general purpose Kalman approaches for the experimental oculus tracking.
+Since there are plenty of papers available on different types of sensor fusion including different types of Kalman or 1 Euro filter, we would like to implement XR optimized filters for IMU-Camera fusion and filtering.
+
+	- Research Kalman-like implementations for generic sensor fusion and IMU/Position integration
+	- Completion of 'Positional tracking and Kalman filtering for OpenHMD' Paper?
+	- Dependency free
+
+;Required skills / knowledge: C99, Intermediate DSP knowledge, Advanced Linear Algebra
+
+;Difficulty: hard
+
+=== Room scale tooling ===
+
+Since the implementation of NOLO and other positionally tracked devices, we need some sort of configuration model and tooling to do room-scale setup.
+This will be ideally done in something like SDL2 or QT, needs to function multi-platform (Linux, Mac OSX, Windows).
+
+	- Setup model in OpenHMD for room scale calibration for devices that support positional
+	- configuration model, 3D visualisation, interoperablility between different positional models (convert everything to Meters).
+
+;Required skills / knowledge: C99 and C++, Understanding of UX Design, Multi-Platform testing
+
+;Difficulty: medium
+
+=== libconvergence first implementation ===
+
+OpenHMD among other XR drivers currently uses a combination of hidapi, libusb, uvc camera among other libraries, where most of them require hacks to be suitable for XR devices.
+libconvergence is planned as a Generic low-level library that will replace hidapi, libuvc and similar for a XR oriented low level access library.
+	
+	- Multi-Platform, hid, usb, bluetooth, uvc/camera
+
+;Required skills / knowledge: C99, Multi-Platform development, Intermediate OS knowledge
+
+;Difficulty: medium
+
+=== Open Source SLAM tracking using stereo camera's ===
+
+More devices are changing to a 'inside-out' model using SLAM (Simultaneous localization and mapping) methods, commonly used in robotics.
+Most of the available open source libraries that focus on this are build for robotics and not optimized for high response realtime use.
+
+	- Look into existing implementations
+	- Describe and Implement a realtime optimized SLAM implementation in OpenHMD
+
+;Required skills / knowledge: C99, Advanced DSP knowledge, Advanced CV knowledge, Robotics background and former SLAM experience is a pre 
+
+;Difficulty: hard
+
+=== C99 CV library focussed on realtime XR related functionality ===
+
+Most libraries like OpenCV are quite general purpose and difficult to maintain as a library.
+Since we are using quite specific and mostly realtime optimized algorithms, and try to stay dependency freem it makes sense to implement our own little c99 cv library, implementing realt-time optimized algorithms, or lifting open source implementations from libraries like OpenCV and porting them to c99.
+
+	- Implement realtime optimized CV algorithms for pnp, blob tracking, filtering etc
+	- dependency free
+
+;Required skills / knowledge: C99, Intermediate DSP knowledge, Advanced CV knowledge
+
+;Difficulty: medium/hard
+
+=== Mesh distortion implementation ===
+
+OpenHMD uses a Pano-Tools model in combination with a universal screen-space shader that corrects for lens distortion and chromatic abberation.
+Modern approaches uses a mesh-distortion model that gets applied to the camera. Monado has been implementing a implementation based on OpenHMD's pano-tools parameters.
+This could be backported and improved, including adding missing pano-tools variables to HMD's which do not have this yet.
+
+	- Lift/reference/re-implement from Monado
+	- re-evaluate 'legacy' distortion model
+
+;Required skills / knowledge: C99, Basic CV knowledge
+
+;Difficulty: easy
+
+=== Vulkan example application ===
+
+OpenHMD has a OpenGL2 and OpenGL3 example using SDL2, since Vulkan is slowely making more sense for game and application development, having a more feature complete demo based on Vulkan would help out a lot.
+
+	- 'Complete' feature demo, including controller support, positional implementations
+
+;Required skills / knowledge: C99, Intermediate experience with Vulkan
+
+;Difficulty: easy
+
+=== Windows compsitor ===
+
+Currently the only way to use OpenHMD on Windows is through Extended Mode, which is not (easily) supported by some devices anymore.
+Windows has some methods through directx12 to get a direct mode context.
+
+	- Direct mode implementation with directx/opengl - directx/vulkan interopt methods
+
+;Required skills / knowledge: C99, Basic experience with DirextX, OpenGL and Vulkan, Windows development
+
+;Difficulty: medium
+
+=== Mac OSX compsitor ===
+
+Apple has no method to doing direct mode it seems, Metal should be evaluated to look for methods to do such thing.
+Alternatively we could make a compositor that at least renders on the right screen and does initial setup to improve the experience on this platform.
+
+	- Direct mode implementation with directx/opengl - directx/vulkan interopt methods
+
+;Required skills / knowledge: C99, Basic experience with Metal and OpenGL is a pre, OSX Development
+
+;Difficulty: medium
