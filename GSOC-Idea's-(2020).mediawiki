@@ -36,6 +36,9 @@ This will be ideally done in something like SDL2 or QT, needs to function multi-
 
 OpenHMD among other XR drivers currently uses a combination of hidapi, libusb, uvc camera among other libraries, where most of them require hacks to be suitable for XR devices.
 libconvergence is planned as a Generic low-level library that will replace hidapi, libuvc and similar for a XR oriented low level access library.
+
+A big hurdle is Multi-Platform availability, where bluetooth or camera support can be tricky. This could mean we have to support different native implementations for certain features, or use multiple libraries to support all use cases.
+Linux, Mac OSX and Windows 10 are a minimum requirement for this library, but platforms like FreeBSD and Android should be taken in consideration for future proving.
 	
 	- Multi-Platform, hid, usb, bluetooth, uvc/camera
 
