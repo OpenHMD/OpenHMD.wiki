@@ -22,11 +22,11 @@ Since there are plenty of papers available on different types of sensor fusion i
 
 === Room scale tooling ===
 
-Since the implementation of NOLO and other positionally tracked devices, we need some sort of configuration model and tooling to do room-scale setup.
+Since the implementation of NOLO and other positional tracked devices, we need some sort of configuration model and tooling to do room-scale setup.
 This will be ideally done in something like SDL2 or QT, needs to function multi-platform (Linux, Mac OSX, Windows).
 
 	- Setup model in OpenHMD for room scale calibration for devices that support positional
-	- configuration model, 3D visualisation, interoperablility between different positional models (convert everything to Meters).
+	- configuration model, 3D visualization, interoperability between different positional models (convert everything to Meters).
 
 ;Required skills / knowledge: C99 and C++, Understanding of UX Design, Multi-Platform testing
 
@@ -58,7 +58,7 @@ Most of the available open source libraries that focus on this are build for rob
 === C99 CV library focussed on realtime XR related functionality ===
 
 Most libraries like OpenCV are quite general purpose and difficult to maintain as a library.
-Since we are using quite specific and mostly realtime optimized algorithms, and try to stay dependency freem it makes sense to implement our own little c99 cv library, implementing realt-time optimized algorithms, or lifting open source implementations from libraries like OpenCV and porting them to c99.
+Since we are using quite specific and mostly realtime optimized algorithms, and try to stay dependency-free it makes sense to implement our own little c99 cv library, implementing realtime optimized algorithms, or lifting open source implementations from libraries like OpenCV and porting them to c99.
 
 	- Implement realtime optimized CV algorithms for pnp, blob tracking, filtering etc
 	- dependency free
@@ -69,7 +69,7 @@ Since we are using quite specific and mostly realtime optimized algorithms, and 
 
 === Mesh distortion implementation ===
 
-OpenHMD uses a Pano-Tools model in combination with a universal screen-space shader that corrects for lens distortion and chromatic abberation.
+OpenHMD uses a Pano-Tools model in combination with a universal screen-space shader that corrects for lens distortion and chromatic aberration.
 Modern approaches uses a mesh-distortion model that gets applied to the camera. Monado has been implementing a implementation based on OpenHMD's pano-tools parameters.
 This could be backported and improved, including adding missing pano-tools variables to HMD's which do not have this yet.
 
@@ -90,7 +90,7 @@ OpenHMD has a OpenGL2 and OpenGL3 example using SDL2, since Vulkan is slowely ma
 
 ;Difficulty: easy
 
-=== Windows compsitor ===
+=== Windows compositor ===
 
 Currently the only way to use OpenHMD on Windows is through Extended Mode, which is not (easily) supported by some devices anymore.
 Windows has some methods through directx12 to get a direct mode context.
@@ -101,7 +101,7 @@ Windows has some methods through directx12 to get a direct mode context.
 
 ;Difficulty: medium
 
-=== Mac OSX compsitor ===
+=== Mac OSX compositor ===
 
 Apple has no method to doing direct mode it seems, Metal should be evaluated to look for methods to do such thing.
 Alternatively we could make a compositor that at least renders on the right screen and does initial setup to improve the experience on this platform.
