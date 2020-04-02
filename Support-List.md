@@ -14,7 +14,7 @@
 | 3Glasses D3             | Yes (0.3.0)                 | Yes                | -        | Yes                   |
 | LG R100 (LG 360 VR)     | Yes (branch)                | Yes                | -        | No                    |
 | WVR1 (SpearI FHD)       | Yes (master)                | Yes                | -        | No                    | |
-| WVR2 (SpearI 2K)        | Yes (master)                | Yes                | -        | No                    | |
+| WVR2 (SpearI 2K)        | Yes (master)                | Yes                | -        | Yes                   | |
 | WVR3 (SpearII)          | Yes (master)                | Yes                | -        | Yes                   | |
 
 # AR
