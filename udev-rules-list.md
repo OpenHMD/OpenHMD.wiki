@@ -11,7 +11,7 @@ It might be necessary to re-plug the HMD, and if everything fails a reboot shoul
 
 A well maintained and consistent set of udev rules for popular XR hardware can be found in [xr-hardware](https://gitlab.freedesktop.org/monado/utilities/xr-hardware).
 
-Some distributions
+xr-hardware has been packaged for these distributions:
 * Archlinux AUR [xr-hardware-git](https://aur.archlinux.org/packages/xr-hardware-git/)
 * Ubuntu [xr-hardware in the Monado PPA](https://launchpad.net/~monado-xr/+archive/ubuntu/monado)
 
