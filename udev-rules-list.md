@@ -1,6 +1,25 @@
 # udev rules
 
-On Linux, to access a HMD you have to add the udev rules to your system, this is mostly done by running these commands as root, and then re-plugging your device.
+On Linux, OpenHMD (and other XR runtimes like SteamVR and Monado) require direct access to the USB interface of HMDs. For this purpose, respective udev rules have to be installed. After installing udev rules with any method, udev has to be told to reload rules:
+```
+udevadm control --reload-rules
+udevadm trigger
+```
+It might be necessary to re-plug the HMD, and if everything fails a reboot should do the trick.
+
+## xr-hardware
+
+A well maintained and consistent set of udev rules for popular XR hardware can be found in [xr-hardware](https://gitlab.freedesktop.org/monado/utilities/xr-hardware).
+
+Some distributions
+* Archlinux AUR [xr-hardware-git](https://aur.archlinux.org/packages/xr-hardware-git/)
+* Ubuntu [xr-hardware in the Monado PPA](https://launchpad.net/~monado-xr/+archive/ubuntu/monado)
+
+On other distributions the udev rules from xr-hardware can be installed by copying `70-xrhardware.rules` into `/usr/lib/udev/rules.d/70-xrhardware.rules` or running `sudo make install`.
+
+## Creation and manual installation of udev rules
+
+If your HMD is not supported by xr-hardware or you want to create your own rules instead, here is how.
 
 You can utilize these devices with hidapi via libusb:
 ```sh
