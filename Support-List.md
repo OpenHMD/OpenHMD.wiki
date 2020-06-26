@@ -5,6 +5,7 @@
 | Oculus Rift DK1         | Yes (0.1.0)                 | Yes                | -        | Yes                   |
 | Oculus Rift DK2         | Yes (0.2.0)                 | Yes                | No       | Yes                   |
 | Oculus Rift CV1         | Yes (0.3.0)                 | Yes                | No       | Yes                   |
+| Oculus Rift S           | Yes (master)                | Yes                | No       | Preliminary           | Distortion taken from CV1, not perfect but works
 | HTC Vive                | Yes (0.3.0)                 | Yes                | No       | [preliminary](https://github.com/OpenHMD/OpenHMD/pull/90) |
 | HTC Vive Pro            | Yes (0.3.0)                 | Yes                | No       | No                    |
 | Playstation VR (PSVR)   | Yes (master)                | Yes                | No       | No                    |
