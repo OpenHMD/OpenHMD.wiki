@@ -3,8 +3,8 @@
 |         Device          |           Supported         |      Rotation      | Position | Distortion Correction | Additional Notes          |
 |:-----------------------:|:---------------------------:|:------------------:|:--------:|:---------------------:|:----:|
 | Oculus Rift DK1         | Yes (0.1.0)                 | Yes                | -        | Yes                   |
-| Oculus Rift DK2         | Yes (0.2.0)                 | Yes                | No       | Yes                   |
-| Oculus Rift CV1         | Yes (0.3.0)                 | Yes                | No       | Yes                   |
+| Oculus Rift DK2         | Yes (0.2.0)                 | Yes                |[Experimental](https://github.com/thaytan/OpenHMD/tree/rift-kalman-filter) | Yes | Experimental (working) branch on contributor's repository |
+| Oculus Rift CV1         | Yes (0.3.0)                 | Yes                |[Experimental](https://github.com/thaytan/OpenHMD/tree/rift-kalman-filter) | Yes | Experimental (working) branch on contributor's repository |
 | Oculus Rift S           | Yes (master)                | Yes                | No       | Preliminary           | Distortion taken from CV1, not perfect but works
 | HTC Vive                | Yes (0.3.0)                 | Yes                | No       | [preliminary](https://github.com/OpenHMD/OpenHMD/pull/90) |
 | HTC Vive Pro            | Yes (0.3.0)                 | Yes                | No       | No                    |
