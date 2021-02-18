@@ -18,7 +18,7 @@ Note that on some devices like the Oculus Rift CV1 the HMD display will only pow
 
 Graphics driver vendors have decided to implement direct mode as default behavior for known HMDs, which means that those HMD displays are not visible to monitor configuration tools and rendering VR content to a HMD requires the use of specific APIs.
 
-On Windows those APIs are part of Direct3D and there is no public documentation about them - only HMD vendors are supposed to implement VR compositors that use direct mode.
+On Windows those APIs are part of Direct3D and for a long time there has been no public documentation about them - only HMD vendors were supposed to implement VR compositors that use direct mode. Microsoft released [an example and some documentation about their EDID extensions](https://github.com/microsoft/Windows-classic-samples/tree/master/Samples/DisplayCoreCustomCompositor) but to date there is no open source compositor demonstrating the use of these APIs in a real world setting.
 
 On Linux the common direct mode API for Nvidia, AMD and Intel is VK_EXT_direct_mode_display, which is a Vulkan extension. On the AMD and Intel graphics drivers this Vulkan extension is implemented on top of the DRM leases API, which can theoretically be used directly to implement direct mode without Vulkan.
 
