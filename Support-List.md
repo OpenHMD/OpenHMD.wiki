@@ -33,3 +33,4 @@
 | Playstation Move        | Yes (branch)                | Yes                | No       | hidapi-hidraw only for now (linux only)|
 | Playstation DualShock 4 | Yes (branch)                | Yes                | No       | hidapi-hidraw only for now (linux only)|
 | Oculus Touch + Remote   | Yes (master)                | Yes                | No       | Requires to be pre-paired to a HMD before|
+| Oculus Touch 2nd Gen (Rift S, Quest)   | Yes (master) | Yes                | No       | Requires to be pre-paired to a HMD before|
