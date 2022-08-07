@@ -1,6 +1,8 @@
 # Extended Mode on nVidia
 
-:warning: Enabling extended mode with the `AllowHMD` Xorg option will disable the nVidias direct mode support, until this setting is removed or disabled. :warning:
+With Extended mode, the user is responsible for enabling the display and extending the desktop to it, as well as moving a VR view to the display.
+
+:warning: If you want to use direct mode again while AllowHMD is enabled, make sure that the display is disabled. If the desktop is currently extended to the HMD display, acquiring the display for direct mode will fail. :warning:
 
 Starting around the release of SteamVR for Linux, nVidia changed their driver to hide HMDs from X, making them only usable in direct mode. See the [Extended Mode](Extended-Mode) article for more background information.
 
